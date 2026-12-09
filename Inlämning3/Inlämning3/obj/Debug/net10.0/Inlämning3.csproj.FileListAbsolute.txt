@@ -1,0 +1,15 @@
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\bin\Debug\net10.0\Inlämning3.exe
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\bin\Debug\net10.0\Inlämning3.deps.json
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\bin\Debug\net10.0\Inlämning3.runtimeconfig.json
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\bin\Debug\net10.0\Inlämning3.dll
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\bin\Debug\net10.0\Inlämning3.pdb
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\obj\Debug\net10.0\Inlämning3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\obj\Debug\net10.0\Inlämning3.AssemblyInfoInputs.cache
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\obj\Debug\net10.0\Inlämning3.AssemblyInfo.cs
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\obj\Debug\net10.0\Inlämning3.csproj.CoreCompileInputs.cache
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\obj\Debug\net10.0\Inlämning3.dll
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\obj\Debug\net10.0\refint\Inlämning3.dll
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\obj\Debug\net10.0\Inlämning3.pdb
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\obj\Debug\net10.0\Inlämning3.genruntimeconfig.cache
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\obj\Debug\net10.0\ref\Inlämning3.dll
+C:\Users\moal09001\Downloads\aray inlämning\Inlämning3\Inlämning3\obj\Debug\net10.0\Inlämning3.csproj.Up2Date
